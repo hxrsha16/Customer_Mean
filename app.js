@@ -31,7 +31,7 @@ main().catch((error) => console.error(error));
 
 async function main() {
     // prepre conn string
-    const connectionString = "mongodb+srv://harshavardhanka08_db_user:I4Sjpj6TtrZG5Ic7@cluster0.rjcdcvk.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
+    const connectionString = "your string";
     await mongoose.connect(connectionString);
     mongoose.set('strictQuery', true);
 }
